@@ -1,0 +1,32 @@
+Package: IsoMerge
+Title: Multi-Sample Long-Read Transcriptome Merge and Annotation
+Version: 0.1.0
+Authors@R: c(
+    person("Puwen", "Tan", email = "puwentan@umich.edu",
+           role = c("aut", "cre"), comment = c(ORCID = "")),
+    person("Kin Fai", "Au", email = "kinfai@umich.edu",
+           role = "aut", comment = c(ORCID = ""))
+  )
+Description: IsoMerge merges per-sample GTF files from long-read RNA-seq
+    (IsoQuant, StringTie, FLAIR) into a unified transcriptome annotation.
+    It performs seed-based clustering with intron chain fingerprinting,
+    reliability-aware coordinate selection, expression collapse, reference
+    comparison, and tissue-specific annotation extraction. Designed to scale
+    from tens to thousands of samples with hybrid memory-efficient architecture.
+License: MIT + file LICENSE
+URL: https://github.com/puwentan/IsoMerge
+BugReports: https://github.com/puwentan/IsoMerge/issues
+Depends: R (>= 4.0.0), methods
+Imports: data.table, parallel, Matrix
+Suggests: testthat (>= 3.0.0)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.0
+Collate: 'zzz.R' 'AllClasses.R' 'AllGenerics.R' 'helpers.R'
+        'gtf_merge.R' 'exp_merge.R' 'gtf_compare.R' 'gtf_filter.R'
+        'gtf_extract.R' 'tissue_db.R'
+NeedsCompilation: no
+Packaged: 2026-05-17 03:36:11 UTC; puwentan
+Author: Puwen Tan [aut, cre],
+  Kin Fai Au [aut]
+Maintainer: Puwen Tan <puwentan@umich.edu>

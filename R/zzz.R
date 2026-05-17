@@ -1,0 +1,28 @@
+# Suppress R CMD check NOTEs for data.table NSE variables
+utils::globalVariables(c(
+  ".", ".I", ".N", ".SD",
+  "Biosample_class", "Biosample_tissue", "N", "Sample_ID_adjusted",
+  "annotated_tes", "annotated_tss", "annotation_status", "biosample_class",
+  "certainty", "class_code", "class_description", "cluster_id", "count",
+  "count_path", "data_tes", "data_tss", "em_count", "end", "ex_end",
+  "ex_start", "exact_fp", "exon_num", "exon_rank", "fcase", "final_id",
+  "gene_id", "gene_name", "gene_type", "group_n_exact", "grp_idx",
+  "has_annotated", "has_known", "i.chr", "i.final_id", "i.gene_id",
+  "i.grp_idx", "i.intron_chain", "i.rep_tes", "i.rep_tss", "i.strand",
+  "intron_chain", "is_first", "is_last", "is_mono", "is_novel",
+  "is_novel_grp", "is_seed", "keep", "kept", "known_ids", "level",
+  "match_type", "multimapping_rate", "n_detected", "n_ex", "n_exons",
+  "n_expressed", "n_query_matches", "n_samples", "n_tes_reliable",
+  "n_tss_reliable", "orig_end", "orig_id", "orig_start", "parent_exact_fp",
+  "pct_detected", "pct_kept", "precision", "query_id", "ratio",
+  "recommendation", "ref_gene_id", "ref_transcript_id", "rep_tes",
+  "rep_tss", "rep_uid", "sample_class", "sample_id", "sample_list",
+  "seed_eligible", "sensitivity", "sort_key", "src_tx_ids", "start",
+  "status", "strand", "structure_fp", "suggested_id", "suggested_tes",
+  "suggested_tss", "tes", "tes_diff", "tes_diff_to_parent", "tes_evidence",
+  "tes_reliable", "tissue", "tissue_group", "tissue_lower", "total",
+  "total_count", "tpm", "transcript_id", "transcript_name", "transcript_type",
+  "tsl", "tss", "tss_diff", "tss_diff_to_parent", "tss_evidence",
+  "tss_reliable", "tx_class", "tx_e", "tx_ids", "tx_s", "type", "uid",
+  "unique_count", "x.end", "x.start"
+))
